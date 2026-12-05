@@ -1,4 +1,4 @@
-# Pemetaan Aspirasi dan Keluhan Pengguna Mobile JKN
+# Pemetaan Aspirasi dan Keluhan Pengguna Mobile JKN Berbasis Pemodelan Topik dan Analisis Sentimen pada Ulasan Google Play Store
 
 Project Akhir Pemrosesan Teks, Semester Gasal 2026/2027.
 
