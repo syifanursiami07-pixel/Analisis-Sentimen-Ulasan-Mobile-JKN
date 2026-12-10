@@ -73,7 +73,7 @@ Jangan mengubah ambang atau aturan setelah melihat hasil.
 |---|---|
 | Kappa uji coba 20 ulasan (mandiri) | 0,802 |
 | Kappa 300 ulasan (mandiri, sebelum diskusi) | 0,829 (lolos ambang 0,60) |
-| Label emas | 911 ulasan dipakai (180 negatif, 87 positif), sisanya `X` |
+| Label emas | 911 ulasan dipakai ( 575 negatif, 336 positif), sisanya `X` |
 | Lexicon vs label emas: cakupan | 89,5% (815 dari 911 punya skor ≠ 0) |
 | Lexicon vs label emas: akurasi (skor 0 dianggap salah) | 0,658 |
 | Lexicon vs label emas: Cohen's Kappa | 0,213 |
