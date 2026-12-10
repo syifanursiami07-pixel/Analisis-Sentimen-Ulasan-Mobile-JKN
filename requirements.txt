@@ -1,0 +1,14 @@
+pandas
+numpy
+scikit-learn
+gensim
+PySastrawi
+imbalanced-learn
+matplotlib
+seaborn
+wordcloud
+tqdm
+jupyter
+ipykernel
+nbstripout
+google-play-scraper

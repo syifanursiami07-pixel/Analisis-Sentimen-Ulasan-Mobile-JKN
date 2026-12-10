@@ -1,0 +1,11 @@
+Model,Fitur,Balancing,CV F1-Macro (Train),Accuracy (Test),Precision Macro (Test),Recall Macro (Test),F1-Score Macro (Test),Salah Prediksi (Test)
+SVM,FastText,Dengan SMOTE,0.9547,0.9765,0.9778,0.9688,0.9731,4
+Naive Bayes,TF-IDF,Dengan SMOTE,0.9524,0.9529,0.9553,0.9377,0.9457,8
+Logistic Regression,FastText,Dengan SMOTE,0.9514,0.9706,0.9688,0.9644,0.9666,5
+SVM,FastText,Tanpa SMOTE,0.9507,0.9824,0.9872,0.9732,0.9797,3
+Logistic Regression,TF-IDF,Dengan SMOTE,0.9426,0.9471,0.9461,0.9333,0.9392,9
+Logistic Regression,FastText,Tanpa SMOTE,0.9418,0.9765,0.9831,0.9643,0.9729,4
+SVM,TF-IDF,Dengan SMOTE,0.9389,0.9471,0.951,0.9287,0.9386,9
+SVM,TF-IDF,Tanpa SMOTE,0.9289,0.9294,0.9524,0.8929,0.915,12
+Logistic Regression,TF-IDF,Tanpa SMOTE,0.8519,0.9176,0.9453,0.875,0.8996,14
+Naive Bayes,TF-IDF,Tanpa SMOTE,0.7922,0.8647,0.9161,0.7946,0.825,23
