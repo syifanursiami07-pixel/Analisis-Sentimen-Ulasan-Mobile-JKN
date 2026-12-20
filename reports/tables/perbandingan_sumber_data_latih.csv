@@ -1,0 +1,3 @@
+Data latih,N latih,Accuracy (Validasi),F1-Macro (Validasi)
+Semua label latih (manual + antrean + audit + otomatis),7565,0.9824,0.9801
+Hanya label manusia (manual + antrean + audit),1392,0.9765,0.9736

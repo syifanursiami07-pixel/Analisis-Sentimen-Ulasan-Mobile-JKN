@@ -1,0 +1,2 @@
+Model,N Uji,Accuracy (Test),Precision Macro (Test),Recall Macro (Test),F1-Macro (Test),Salah Prediksi (Test),CI95 Akurasi Bawah,CI95 Akurasi Atas
+Naive Bayes | TF-IDF | Dengan SMOTE,170,0.9588,0.9598,0.9466,0.9527,7,0.9175,0.9799

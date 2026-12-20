@@ -1,1 +1,1 @@
-SVM | FastText | Tanpa SMOTE
+Naive Bayes | TF-IDF | Dengan SMOTE
