@@ -1,6 +1,8 @@
 pandas
 numpy
+scipy
 scikit-learn
+joblib
 gensim
 PySastrawi
 imbalanced-learn
@@ -8,6 +10,9 @@ matplotlib
 seaborn
 wordcloud
 tqdm
+openpyxl
+transformers
+torch
 jupyter
 ipykernel
 nbstripout
